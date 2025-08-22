@@ -30,7 +30,8 @@ Perfect for podcast overlays, livestreams, or video intros.
 4. Record your screen (OBS or built-in recorder) and overlay it in your podcast or video.
 
 ## 📸 Preview
-*(Insert GIF or screenshot here if you record one)*
+![Uploading image.png…]()
+
 
 ## 🛠️ Requirements
 - Python 3.x
