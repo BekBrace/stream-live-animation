@@ -13,7 +13,7 @@ Perfect for podcast overlays, livestreams, or video intros.
 ## 🚀 Usage
 1. Clone this repository:
    ```bash
-   git clone https://github.com/yourusername/retro-crt-podcast-live.git
+   git clone https://github.com/bekbrace/stream-live-animation.git
    cd retro-crt-podcast-live
    ```
 
@@ -24,7 +24,7 @@ Perfect for podcast overlays, livestreams, or video intros.
 
 3. Run the animation:
    ```bash
-   python crt_podcast_live.py
+   python main.py
    ```
 
 4. Record your screen (OBS or built-in recorder) and overlay it in your podcast or video.
